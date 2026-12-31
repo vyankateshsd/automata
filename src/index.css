@@ -118,6 +118,25 @@
     --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+.react-flow {
+    --xy-node-background-color: var(--card);
+    --xy-node-color: var(--card-foreground);
+    --xy-node-border: 1px solid var(--border);
+    --xy-node-border-radius: var(--radius);
+
+    --xy-edge-stroke: var(--muted-foreground);
+
+    --xy-handle-background-color: var(--primary);
+    --xy-handle-border-color: var(--background);
+
+    --xy-background-color: var(--background);
+    --xy-background-pattern-dots-color: var(--muted-foreground);
+
+    --xy-controls-button-background-color: var(--card);
+    --xy-controls-button-color: var(--foreground);
+    --xy-controls-button-border-color: var(--border);
+}
+
 @layer base {
     * {
         @apply border-border outline-ring/50;
