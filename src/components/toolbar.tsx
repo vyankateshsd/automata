@@ -4,8 +4,8 @@ import { Ellipsis, RedoIcon, UndoIcon } from "lucide-react";
 export default function Toolbar() {
     return (
         <Controls
-            position="top-center"
-            orientation="horizontal"
+            position="top-left"
+            orientation="vertical"
             showZoom={false}
             showInteractive={false}
         >
