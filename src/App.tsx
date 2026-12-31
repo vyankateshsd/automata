@@ -1,5 +1,11 @@
+import NavBar from "@/components/navbar";
+
 function App() {
-    return <>Hello, World</>;
+    return (
+        <>
+            <NavBar />
+        </>
+    );
 }
 
 export default App;

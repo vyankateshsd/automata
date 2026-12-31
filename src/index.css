@@ -129,3 +129,12 @@
         @apply font-sans;
     }
 }
+
+#root {
+    margin: 0;
+    height: 100dvh;
+    width: 100dvw;
+
+    display: flex;
+    flex-direction: column;
+}
