@@ -1,16 +1,19 @@
 import { Panel } from "@xyflow/react";
 import { ChevronDown } from "lucide-react";
 import { useState } from "react";
+
 import {
     Collapsible,
     CollapsibleContent,
     CollapsibleTrigger,
 } from "@/components/ui/collapsible";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Separator } from "./ui/separator";
+import { Card, CardHeader, CardTitle } from "@/components/ui/card";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import DefinitionTab from "@/components/definitionTab";
+import SimulationTab from "@/components/simulationTab";
 
 export default function CustomPanel() {
-    const [open, setOpen] = useState(false);
+    const [open, setOpen] = useState(true);
     return (
         <Panel
             position="top-right"
@@ -42,11 +45,24 @@ export default function CustomPanel() {
                             Control Panel
                         </CardTitle>
                     </CardHeader>
-                    <Separator />
                     <CollapsibleContent className="h-full">
-                        <CardContent className="h-full">
-                            Control Panel
-                        </CardContent>
+                        <Tabs
+                            defaultValue="def"
+                            className="gap-0"
+                        >
+                            <TabsList className="w-full">
+                                <TabsTrigger value="def">
+                                    Definition
+                                </TabsTrigger>
+                                <TabsTrigger value="sim">
+                                    Simulation
+                                </TabsTrigger>
+                            </TabsList>
+                            <div className="px-4 py-2">
+                                <DefinitionTab />
+                                <SimulationTab />
+                            </div>
+                        </Tabs>
                     </CollapsibleContent>
                 </Card>
             </Collapsible>
