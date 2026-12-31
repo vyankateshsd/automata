@@ -1,0 +1,9 @@
+@reference "@/index.css";
+
+[data-slot="tabs-content"] > section {
+    @apply h-80 w-full py-2;
+}
+
+[data-slot="tabs-content"] {
+    overflow: auto;
+}

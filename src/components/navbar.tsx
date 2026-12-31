@@ -1,6 +1,5 @@
-import { useState } from "react";
-
 import { Button } from "@/components/ui/button";
+import { useKindStore } from "@/store/kindStore";
 
 const labels = {
     fa: "Finite Automata",
@@ -9,7 +8,7 @@ const labels = {
 } as const;
 
 export default function NavBar() {
-    const [kind, setKind] = useState("fa");
+    const { kind, setKind } = useKindStore((state) => state);
     return (
         <nav className="flex h-20 items-center justify-between border-b bg-card/50 shadow-md">
             <h1 className="ml-8 text-2xl">Automata Simulator</h1>

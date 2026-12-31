@@ -48,7 +48,7 @@ export default function CustomPanel() {
                     <CollapsibleContent className="h-full">
                         <Tabs
                             defaultValue="def"
-                            className="gap-0"
+                            className="flex h-full w-full flex-col gap-0"
                         >
                             <TabsList className="w-full">
                                 <TabsTrigger value="def">
@@ -58,7 +58,7 @@ export default function CustomPanel() {
                                     Simulation
                                 </TabsTrigger>
                             </TabsList>
-                            <div className="px-4 py-2">
+                            <div className="min-h-0 flex-1 overflow-y-auto px-4 py-2">
                                 <DefinitionTab />
                                 <SimulationTab />
                             </div>
